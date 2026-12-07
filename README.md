@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ankit%20Notnani&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20CSE%20(AI%20%26%20ML)%20%40%20UPES&descAlignY=55&descSize=16"/>
+<img src="https://github.com/Ankitnotnani/agrisense-llm/raw/main/docs/screenshots/landing.svg" alt="AgriSense-LLM, one of my live projects" width="90%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+%26+SIH+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
 
@@ -178,7 +178,20 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ---
 
-### 5. KASA — AI Laser QR Marking System
+### 5. IDEACT — Intelligent SDG Hackathon Advisor *(Minor Project)*
+
+> NLP platform mapping problem statements to UN SDGs with full execution roadmaps.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/IDEACT)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+- FastAPI backend with a TF-IDF + Logistic Regression SDG classifier and a plain HTML/JS frontend
+- Multi-SDG classification, project ideas with tech stack suggestions (macro F1 0.94 on its own generated 510-problem dataset)
+- Outputs week-by-week project execution roadmaps — not just generic suggestions
+
+---
+### 6. KASA — AI Laser QR Marking System
 
 > **Smart India Hackathon 2025 — Grand Finalist | SIH25021**
 
@@ -193,8 +206,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 - Cloud backend syncing with Indian Railways UDM & TMS portals
 
 ---
-
-### 6. SIMM — Smart Industrial Machine Monitoring
+### 7. SIMM — Smart Industrial Machine Monitoring
 
 > Anomaly detection system for industrial machinery using edge processing and AI.
 
@@ -206,20 +218,6 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 - Isolation Forest model for unsupervised anomaly detection
 - React dashboard (Recharts) showing machine health and live telemetry. Team project: my part was the dashboard components, FastAPI routes and logger-to-backend flow
 - Dashboard polls the FastAPI backend every 3 seconds
-
----
-
-### 7. IDEACT — Intelligent SDG Hackathon Advisor *(Minor Project)*
-
-> NLP platform mapping problem statements to UN SDGs with full execution roadmaps.
-
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/IDEACT)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-- FastAPI backend with a TF-IDF + Logistic Regression SDG classifier and a plain HTML/JS frontend
-- Multi-SDG classification, project ideas with tech stack suggestions (macro F1 0.94 on its own generated 510-problem dataset)
-- Outputs week-by-week project execution roadmaps — not just generic suggestions
 
 ---
 
@@ -262,8 +260,9 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ## Experience
 
-**AI & ML Project Intern**, Empyrean Consultancy Services *(2026)*
+**AI & ML Project Intern**, Empyrean Consultancy Services *(Jun–Aug 2026)*
 - Built BananaSense AI, a MobileNetV2 image classifier with a web demo frontend
+- Proposed an offline desktop app with switchable TFLite models for drone-based crop detection
 
 **Tech & Social Media Intern**, Binary Keeda Education Pvt. Ltd. *(Jun–Aug 2025)*
 - Drove **50% increase in audience engagement** through data-informed content strategy
@@ -277,9 +276,10 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ## Leadership & Campus Roles
 
-- **Associate Secretary** — Avishkarnam Literary Club, UPES *(2023–Present)*
+- **SEE (Student Engagement and Experience) Ambassador** — UPES *(Current)*
+- **Former Associate Secretary** — Avishkarnam Literary Club, UPES
 - **Anchor & Host** — UURJA, Spandan, Ukti — Major UPES Events *(2023–Present)*
-- **Former PR Head** — Pratibimb Photography Club, UPES *(2023–24)*
+- **Former Head of PR & Sponsorship** — Pratibimb Photography Club, UPES
 
 ---
 
