@@ -43,7 +43,6 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 |---|---|---|
 | **Grand Finalist — NASA Space Apps Challenge** | 2025 | ChronoClime — Weather Intelligence App |
 | **Grand Finalist — Smart India Hackathon (SIH25021)** | 2025 | KASA — AI Laser QR Marking System |
-| **Multiple Inter-College Hackathon Winner** | 2023–25 | Various AI & Full-Stack Projects |
 
 </div>
 
@@ -75,12 +74,10 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 **Backend & APIs**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Databases & Cloud**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
