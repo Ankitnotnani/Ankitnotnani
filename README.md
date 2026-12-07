@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ankit%20Notnani&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20CSE%20(AI%20%26%20ML)%20%40%20UPES&descAlignY=55&descSize=16"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+%26+SIH+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
 
 <br/>
 
@@ -21,9 +21,9 @@
 
 **AI & ML Engineer · Full-Stack Developer · CSE (AI & ML) @ UPES Dehradun**
 
-Third-year undergrad who builds end-to-end AI systems that actually ship — computer vision models, NLP pipelines, full-stack products, and hardware integrations with ESP32 and ESP8266.
+Third-year undergrad who builds end-to-end AI systems that actually ship — computer vision models, NLP pipelines, full-stack products, and hardware integrations with ESP32 and Raspberry Pi.
 
-Grand Finalist at **NASA Space Apps Challenge 2025** with the ChronoClime team.
+Led teams at two of India's largest national hackathons — **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025** — both as Grand Finalists.
 
 I care about clean architecture and useful AI.
 
@@ -31,7 +31,7 @@ I care about clean architecture and useful AI.
 
 📍 Dehradun, India &nbsp;|&nbsp; 📬 ankitnotnani6497@gmail.com &nbsp;|&nbsp; 💼 Open to Internships & Collaborations
 
-I'm a third-year CS student at UPES Dehradun who builds things that ship. My work sits at the intersection of **Computer Vision**, **NLP**, and **Full-Stack Engineering** — from training MobileNet models on agricultural datasets to wiring ESP32 sensors into cloud dashboards. I was a Grand Finalist at NASA Space Apps Challenge 2025 and care about systems that are **useful and well structured**.
+I'm a third-year CS student at UPES Dehradun who builds things that ship. My work sits at the intersection of **Computer Vision**, **NLP**, and **Full-Stack Engineering** — from training MobileNet models on agricultural datasets to wiring ESP32 sensors into cloud dashboards. I've led teams at two of India's largest national hackathons and care deeply about systems that are **scalable, useful, and production-ready**.
 
 ---
 
@@ -42,6 +42,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 | Award | Year | Project |
 |---|---|---|
 | **Grand Finalist — NASA Space Apps Challenge** | 2025 | ChronoClime — Weather Intelligence App |
+| **Grand Finalist — Smart India Hackathon (SIH25021)** | 2025 | KASA — AI Laser QR Marking System |
 | **Multiple Inter-College Hackathon Winner** | 2023–25 | Various AI & Full-Stack Projects |
 
 </div>
@@ -81,6 +82,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -124,6 +126,22 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 - Integrated ESP8266 IoT gateway for hardware-based GPS location input
 - Built AI weather chatbot + animated forecast UI + mobile-responsive frontend
 - Optimal Day Finder for proactive scheduling around weather windows
+
+---
+
+### KASA — AI Laser QR Marking System
+
+> **Smart India Hackathon 2025 — Grand Finalist | SIH25021**
+
+![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+
+- QR lifecycle traceability system for Indian Railways track components
+- MobileNetV3 + Coral Edge TPU for on-device AI inference
+- AI analytics dashboard with failure-rate visualisations (Dash/Plotly)
+- Cloud backend syncing with Indian Railways UDM & TMS portals
 
 ---
 
