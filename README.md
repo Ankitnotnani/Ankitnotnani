@@ -56,7 +56,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 | Award | Year | Project |
 |---|---|---|
 | **Grand Finalist, NASA Space Apps Challenge** | 2025 | ChronoClime, Weather Intelligence App |
-| **Grand Finalist, Smart India Hackathon (SIH25021)** | 2025 | KASA, AI Laser QR Marking System |
+| **Grand Finalist, Smart India Hackathon** | 2025 | KASA |
 
 </div>
 
@@ -84,43 +84,36 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**AI / ML & Data**
+**AI / ML**
 
+![LLMs and RAG (FAISS)](https://img.shields.io/badge/LLMs_%26_RAG-FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![QLoRA (basic)](https://img.shields.io/badge/QLoRA-%28basic%29-8A2BE2?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS_RAG-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![QLoRA](https://img.shields.io/badge/QLoRA-%28basic%29-8A2BE2?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-444444?style=for-the-badge&logo=spacy&logoColor=white)
 
-**Frontend**
-
-![React (basic)](https://img.shields.io/badge/React_%28basic%29-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-**Backend & APIs**
+**Web & Backend**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-444444?style=for-the-badge&logo=postman&logoColor=white)
+![React (basic)](https://img.shields.io/badge/React_%28basic%29-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js (basic)](https://img.shields.io/badge/Next.js_%28basic%29-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Spring Boot (basic)](https://img.shields.io/badge/Spring_Boot_%28basic%29-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
-**Databases & Cloud**
+**Tools & Cloud**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git and GitHub](https://img.shields.io/badge/Git_%26_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![AWS (basic)](https://img.shields.io/badge/AWS_%28basic%29-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker (basic)](https://img.shields.io/badge/Docker_%28basic%29-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS (basic)](https://img.shields.io/badge/AWS_%28basic%29-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-**Hardware & Edge**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+**Core CS:** Data structures and algorithms, OOP
 
 ---
 
@@ -171,7 +164,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
 
-- MobileNetV2 transfer learning with about **97% validation accuracy** from the training run
+- MobileNetV2 transfer learning for multi-class ripeness detection
 - Confidence, shelf life estimate and spoilage risk per prediction
 - Prediction history, analytics dashboard and CSV export
 
@@ -205,19 +198,12 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 - Outputs week-by-week project execution roadmaps — not just generic suggestions
 
 ---
-### 6. KASA — AI Laser QR Marking System
+### 6. KASA
 
-> **Smart India Hackathon 2025 — Grand Finalist | SIH25021**
+> **Smart India Hackathon 2025, Grand Finalist**
 
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-
-- QR lifecycle traceability system for Indian Railways track components
-- MobileNetV3 + Coral Edge TPU for on-device AI inference
-- AI analytics dashboard with failure-rate visualisations (Dash/Plotly)
-- Cloud backend syncing with Indian Railways UDM & TMS portals
+- Grand Finalist project at Smart India Hackathon 2025
+- No public repository yet, so no further details are listed here
 
 ---
 ### 7. SIMM — Smart Industrial Machine Monitoring
@@ -267,7 +253,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ### More
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C853?style=flat-square&logo=vercel)](https://portfolio-vtuf.vercel.app/) &nbsp; [![Algorithm Lab](https://img.shields.io/badge/Algorithm_Lab-C_%2B_Python-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/algorithm_lab_3rd_sem-500124273-) &nbsp; Personal portfolio (React + TypeScript + Vite) and my DAA lab programs from 3rd semester.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C853?style=flat-square&logo=vercel)](https://portfolio-vtuf.vercel.app/) &nbsp; Personal portfolio (React + TypeScript + Vite).
 
 ---
 
