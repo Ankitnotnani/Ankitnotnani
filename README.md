@@ -24,7 +24,7 @@
 
 **AI & ML Engineer · Full-Stack Developer · CSE (AI & ML) @ UPES Dehradun**
 
-Third-year undergrad who builds end-to-end AI products: LLM and RAG apps, computer vision models, NLP pipelines, full-stack web apps and ESP32/ESP8266 hardware projects. Grand Finalist at **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025**.
+Final-year undergrad (B.Tech CSE, AI & ML, 2023-2027) who builds end-to-end AI products: LLM and RAG apps, computer vision models, NLP pipelines, full-stack web apps and ESP32/ESP8266 hardware projects. Grand Finalist at **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025**.
 
 My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major project, team of four), **Echo**, an LLM chat app with API key failover and caching, and **BananaSense AI**, a ripeness classifier with a live dashboard. All three are deployed, links below.
 
@@ -62,26 +62,41 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ---
 
+## Education
+
+- **B.Tech in Computer Science and Engineering (AI & ML)**, University of Petroleum and Energy Studies (UPES), Dehradun *(2023-2027)*
+- St. George's College, Agra: Class X 91%, Class XII 81%
+
+---
+
+## Certifications
+
+- AWS Foundations of Prompt Engineering, Amazon Web Services *(Jun 2026)*
+- SQL and Relational Databases 101, IBM Skills Network *(Jun 2026)*
+- Career Essentials in Generative AI, Microsoft & LinkedIn Learning *(Jun 2026)*
+- Data Analytics Job Simulation, Deloitte *(Jun 2026)*
+
+---
+
 ## Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **AI / ML & Data**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS_RAG-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![QLoRA](https://img.shields.io/badge/QLoRA-%28basic%29-8A2BE2?style=for-the-badge)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React (basic)](https://img.shields.io/badge/React_%28basic%29-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -89,15 +104,15 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 **Backend & APIs**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Boot (basic)](https://img.shields.io/badge/Spring_Boot_%28basic%29-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Databases & Cloud**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS (basic)](https://img.shields.io/badge/AWS_%28basic%29-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker (basic)](https://img.shields.io/badge/Docker_%28basic%29-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
@@ -141,7 +156,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 - Automatic failover across an API key pool (Gemini and Groq) through LiteLLM
-- Response cache keyed on model plus messages, SQLite session history
+- SHA-256-keyed response cache (model plus messages), SQLite session history
 - 30+ backend tests, Docker setup, deployed on Render and Vercel
 
 ---
@@ -168,7 +183,6 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/ChronoClime)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/-ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
 - Designed **ACIS** (Activity Climate Index Score), a personalised 1–10 activity-centric weather score
@@ -227,7 +241,6 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/SwipeShop)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 - Gesture-based product discovery interface inspired by swipe UX patterns
@@ -260,13 +273,13 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ## Experience
 
-**AI & ML Project Intern**, Empyrean Consultancy Services *(Jun–Aug 2026)*
+**AI & ML Project Intern**, Empyrean Consultancy Services Pvt Ltd *(Jun–Aug 2026)*
 - Built BananaSense AI, a MobileNetV2 image classifier with a web demo frontend
 - Proposed an offline desktop app with switchable TFLite models for drone-based crop detection
 
 **Tech & Social Media Intern**, Binary Keeda Education Pvt. Ltd. *(Jun–Aug 2025)*
-- Drove **50% increase in audience engagement** through data-informed content strategy
-- Authored podcast scripts & maintained backend technical documentation
+- Drove social media strategy, raising audience engagement by **50% within two months**
+- Maintained backend technical documentation; co-produced podcast scripts with engineers
 
 **Social Intern**, Chhanv Foundation *(Jun–Jul 2024)*
 - Supported acid attack survivors through campaigns at Sheroes Hangout Cafe, Agra
@@ -277,7 +290,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 ## Leadership & Campus Roles
 
 - **SEE (Student Engagement and Experience) Ambassador** — UPES *(Current)*
-- **Former Associate Secretary** — Avishkarnam Literary Club, UPES
+- **Former Associate Secretary** — Avishkarnam Literary Club, UPES; organizer of the Ukti, Uurja and Spandan university fests
 - **Anchor & Host** — UURJA, Spandan, Ukti — Major UPES Events *(2023–Present)*
 - **Former Head of PR & Sponsorship** — Pratibimb Photography Club, UPES
 
