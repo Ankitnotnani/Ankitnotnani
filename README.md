@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Ankitnotnani/agrisense-llm/raw/main/docs/screenshots/landing.svg" alt="AgriSense-LLM, one of my live projects" width="90%"/>
+<img src="https://github.com/Ankitnotnani/Ankitnotnani/raw/main/assets/header.svg" alt="Ankit Notnani, AI & ML Engineer and Full-Stack Developer (portfolio home page)" width="90%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+%26+SIH+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
 
