@@ -9,7 +9,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankit-notnani-24b11823a)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitnotnani6497@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitnotnani)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://banana-sense-ai.vercel.app/#dashboard)
+[![AgriSense](https://img.shields.io/badge/AgriSense--LLM-Live-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://agrisense-llm.vercel.app)
+[![Echo](https://img.shields.io/badge/Echo-Live-5B6CD9?style=for-the-badge&logo=vercel&logoColor=white)](https://echo-chat-lake.vercel.app)
+[![BananaSense](https://img.shields.io/badge/BananaSense%20AI-Live-FFC800?style=for-the-badge&logo=vercel&logoColor=black)](https://banana-sense-ai.vercel.app/#dashboard)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-vtuf.vercel.app/)
 
 <img src="https://komarev.com/ghpvc/?username=Ankitnotnani&label=Profile+Views&color=58A6FF&style=for-the-badge" alt="Profile Views"/>
 
@@ -21,17 +24,28 @@
 
 **AI & ML Engineer · Full-Stack Developer · CSE (AI & ML) @ UPES Dehradun**
 
-Third-year undergrad who builds end-to-end AI systems that actually ship — computer vision models, NLP pipelines, full-stack products, and hardware integrations with ESP32 and Raspberry Pi.
+Third-year undergrad who builds end-to-end AI products: LLM and RAG apps, computer vision models, NLP pipelines, full-stack web apps and ESP32/ESP8266 hardware projects. Grand Finalist at **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025**.
 
-Led teams at two of India's largest national hackathons — **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025** — both as Grand Finalists.
-
-I care about clean architecture and useful AI.
-
-&nbsp;
+My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major project, team of four), **Echo**, an LLM chat app with API key failover and caching, and **BananaSense AI**, a ripeness classifier with a live dashboard. All three are deployed, links below.
 
 📍 Dehradun, India &nbsp;|&nbsp; 📬 ankitnotnani6497@gmail.com &nbsp;|&nbsp; 💼 Open to Internships & Collaborations
 
-I'm a third-year CS student at UPES Dehradun who builds things that ship. My work sits at the intersection of **Computer Vision**, **NLP**, and **Full-Stack Engineering** — from training MobileNet models on agricultural datasets to wiring ESP32 sensors into cloud dashboards. I've led teams at two of India's largest national hackathons and care deeply about systems that are **scalable, useful, and production-ready**.
+---
+
+## Live Demos
+
+<div align="center">
+
+| Project | What it is | Live | Code |
+|---|---|---|---|
+| **AgriSense-LLM** | Bilingual (EN/Hindi) crop advisory with RAG and safety checks | [agrisense-llm.vercel.app](https://agrisense-llm.vercel.app) | [repo](https://github.com/Ankitnotnani/agrisense-llm) |
+| **Echo** | LLM chat app with multi-key failover and response caching | [echo-chat-lake.vercel.app](https://echo-chat-lake.vercel.app) | [repo](https://github.com/Ankitnotnani/echo) |
+| **BananaSense AI** | Banana ripeness detection, history and analytics | [banana-sense-ai.vercel.app](https://banana-sense-ai.vercel.app/#dashboard) | [repo](https://github.com/Ankitnotnani/banana-sense-ai) |
+| **Portfolio** | My personal site | [portfolio-vtuf.vercel.app](https://portfolio-vtuf.vercel.app/) | [repo](https://github.com/Ankitnotnani/portfolio) |
+
+<sub>Backends run on Render's free tier. The first request after idle can take about a minute.</sub>
+
+</div>
 
 ---
 
@@ -41,8 +55,8 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 | Award | Year | Project |
 |---|---|---|
-| **Grand Finalist — NASA Space Apps Challenge** | 2025 | ChronoClime — Weather Intelligence App |
-| **Grand Finalist — Smart India Hackathon (SIH25021)** | 2025 | KASA — AI Laser QR Marking System |
+| **Grand Finalist, NASA Space Apps Challenge** | 2025 | ChronoClime, Weather Intelligence App |
+| **Grand Finalist, Smart India Hackathon (SIH25021)** | 2025 | KASA, AI Laser QR Marking System |
 
 </div>
 
@@ -61,6 +75,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
@@ -79,9 +94,12 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 **Databases & Cloud**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 **Hardware & Edge**
 
@@ -93,9 +111,44 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ## Featured Projects
 
-### BananaSense AI — Intelligent Fruit Ripeness Detection
+### 1. AgriSense-LLM, Explainable Crop Advisory for Indian Farmers
 
-> Computer vision web app for banana ripeness classification (Unripe, Ripe, Overripe) using transfer learning.
+> UPES major project (team of four, mentor Mr. Aryan Gupta). Gives farmers a six-part advisory: Recommendation, Explanation, Evidence, Confidence, Next Action, Safety Note.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/agrisense-llm)
+[![Live](https://img.shields.io/badge/Live-Demo-00C853?style=flat-square&logo=vercel)](https://agrisense-llm.vercel.app)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FAISS](https://img.shields.io/badge/-FAISS_RAG-0467DF?style=flat-square&logo=meta&logoColor=white)
+
+- FastAPI backend, React + Vite app with English/Hindi interface and voice input
+- RAG over a 12-document agriculture knowledge base (FAISS), with a safety and grounding layer
+- QLoRA fine-tuning run on 640 synthetic records: training loss 1.5651 to 0.0793, validation loss 0.5036 to 0.0766 (short demo run)
+- Hosted demo uses Groq + RAG. The dataset is derived synthetic data, not expert-validated
+
+---
+
+### 2. Echo, LLM Chatbot with Key Failover and Caching
+
+> Full-stack chat app built for the Lyftr AI assignment. Every reply shows its source (live or cache), model, latency and tokens.
+
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/echo)
+[![Live](https://img.shields.io/badge/Live-Demo-00C853?style=flat-square&logo=vercel)](https://echo-chat-lake.vercel.app)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+- Automatic failover across an API key pool (Gemini and Groq) through LiteLLM
+- Response cache keyed on model plus messages, SQLite session history
+- 30+ backend tests, Docker setup, deployed on Render and Vercel
+
+---
+
+### 3. BananaSense AI, Banana Ripeness Detection
+
+> Computer vision web app that classifies bananas as Unripe, Ripe or Overripe using transfer learning.
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/banana-sense-ai)
 [![Live](https://img.shields.io/badge/Live-Demo-00C853?style=flat-square&logo=vercel)](https://banana-sense-ai.vercel.app/#dashboard)
@@ -104,13 +157,12 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
 
 - MobileNetV2 transfer learning with about **97% validation accuracy** from the training run
-- Ripeness prediction with confidence, shelf life estimate and spoilage risk
-- Analytics dashboard, prediction history and CSV export
-- Deployed: FastAPI inference on Render, Next.js frontend on Vercel
+- Confidence, shelf life estimate and spoilage risk per prediction
+- Prediction history, analytics dashboard and CSV export
 
 ---
 
-### ChronoClime — Hyper-Local Weather Intelligence App
+### 4. ChronoClime — Hyper-Local Weather Intelligence App
 
 > **NASA Space Apps Challenge 2025 — Grand Finalist**
 
@@ -126,7 +178,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
-### KASA — AI Laser QR Marking System
+### 5. KASA — AI Laser QR Marking System
 
 > **Smart India Hackathon 2025 — Grand Finalist | SIH25021**
 
@@ -142,7 +194,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
-### SIMM — Smart Industrial Machine Monitoring
+### 6. SIMM — Smart Industrial Machine Monitoring
 
 > Anomaly detection system for industrial machinery using edge processing and AI.
 
@@ -157,7 +209,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
-### IDEACT — Intelligent SDG Hackathon Advisor *(Minor Project)*
+### 7. IDEACT — Intelligent SDG Hackathon Advisor *(Minor Project)*
 
 > NLP platform mapping problem statements to UN SDGs with full execution roadmaps.
 
@@ -171,7 +223,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
-### SwipeShop — Swipe-Based E-Commerce App
+### 8. SwipeShop — Swipe-Based E-Commerce App
 
 > Tinder-style shopping app: swipe right to wishlist, swipe up to add to cart.
 
@@ -186,7 +238,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
-### ExamHub — Microservices Online Exam Platform
+### 9. ExamHub — Microservices Online Exam Platform
 
 > Spring Boot microservices exam system. **Forked** from [aastha-19/Examhub](https://github.com/aastha-19/Examhub), not original work.
 
@@ -201,13 +253,23 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ---
 
+
+### More
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00C853?style=flat-square&logo=vercel)](https://portfolio-vtuf.vercel.app/) &nbsp; [![Algorithm Lab](https://img.shields.io/badge/Algorithm_Lab-C_%2B_Python-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/algorithm_lab_3rd_sem-500124273-) &nbsp; Personal portfolio (React + TypeScript + Vite) and my DAA lab programs from 3rd semester.
+
+---
+
 ## Experience
 
-**Tech & Social Media Intern** — Binary Keeda Education Pvt. Ltd. *(Jun–Aug 2025)*
+**AI & ML Project Intern**, Empyrean Consultancy Services *(2026)*
+- Built BananaSense AI, a MobileNetV2 image classifier with a web demo frontend
+
+**Tech & Social Media Intern**, Binary Keeda Education Pvt. Ltd. *(Jun–Aug 2025)*
 - Drove **50% increase in audience engagement** through data-informed content strategy
 - Authored podcast scripts & maintained backend technical documentation
 
-**Social Intern** — Chhanv Foundation *(Jun–Jul 2024)*
+**Social Intern**, Chhanv Foundation *(Jun–Jul 2024)*
 - Supported acid attack survivors through campaigns at Sheroes Hangout Cafe, Agra
 - Managed records, drafted communications, assisted in cross-functional coordination
 
