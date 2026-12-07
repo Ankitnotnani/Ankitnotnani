@@ -28,7 +28,7 @@ Final-year undergrad (B.Tech CSE, AI & ML, 2023-2027) who builds end-to-end AI p
 
 My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major project, team of four), **Echo**, an LLM chat app with API key failover and caching, and **BananaSense AI**, a ripeness classifier with a live dashboard. All three are deployed, links below.
 
-📍 Dehradun, India &nbsp;|&nbsp; 📬 ankitnotnani6497@gmail.com &nbsp;|&nbsp; 💼 Open to Internships & Collaborations
+📍 Dehradun, India &nbsp;|&nbsp; 📬 ankitnotnani6497@gmail.com &nbsp;|&nbsp; 💼 Looking for full-time roles in AI/ML & Full-Stack
 
 ---
 
@@ -286,7 +286,7 @@ My latest work: **AgriSense-LLM**, a bilingual crop advisory app (UPES major pro
 
 ### Let's Build Something Impactful
 
-*Open to collaborations, research opportunities, and internships in AI/ML & Full-Stack.*
+*Looking for a full-time role in AI/ML & Full-Stack. Always happy to talk about collaborations and research.*
 
 [![Email](https://img.shields.io/badge/ankitnotnani6497%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankitnotnani6497@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankit-notnani-24b11823a)
