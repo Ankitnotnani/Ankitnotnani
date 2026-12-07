@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ankit%20Notnani&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20CSE%20(AI%20%26%20ML)%20%40%20UPES&descAlignY=55&descSize=16"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+%26+SIH+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Ankit+Notnani.;Building+AI+products+that+actually+work.;NASA+Space+Apps+2025+Grand+Finalist;CSE+(AI+%26+ML)+%40+UPES+Dehradun" alt="Typing SVG" />
 
 <br/>
 
@@ -21,17 +21,17 @@
 
 **AI & ML Engineer · Full-Stack Developer · CSE (AI & ML) @ UPES Dehradun**
 
-Third-year undergrad who builds end-to-end AI systems that actually ship — computer vision models, NLP pipelines, full-stack products, and hardware integrations with ESP32 and Raspberry Pi.
+Third-year undergrad who builds end-to-end AI systems that actually ship — computer vision models, NLP pipelines, full-stack products, and hardware integrations with ESP32 and ESP8266.
 
-Led teams at two of India's largest national hackathons — **NASA Space Apps Challenge 2025** and **Smart India Hackathon 2025** — both as Grand Finalists.
+Grand Finalist at **NASA Space Apps Challenge 2025** with the ChronoClime team.
 
-I care about clean architecture, useful AI, and writing code that holds up in production.
+I care about clean architecture and useful AI.
 
 &nbsp;
 
 📍 Dehradun, India &nbsp;|&nbsp; 📬 ankitnotnani6497@gmail.com &nbsp;|&nbsp; 💼 Open to Internships & Collaborations
 
-I'm a third-year CS student at UPES Dehradun who builds things that ship. My work sits at the intersection of **Computer Vision**, **NLP**, and **Full-Stack Engineering** — from training MobileNet models on agricultural datasets to wiring ESP32 sensors into cloud dashboards. I've led teams at two of India's largest national hackathons and care deeply about systems that are **scalable, useful, and production-ready**.
+I'm a third-year CS student at UPES Dehradun who builds things that ship. My work sits at the intersection of **Computer Vision**, **NLP**, and **Full-Stack Engineering** — from training MobileNet models on agricultural datasets to wiring ESP32 sensors into cloud dashboards. I was a Grand Finalist at NASA Space Apps Challenge 2025 and care about systems that are **useful and well structured**.
 
 ---
 
@@ -42,7 +42,6 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 | Award | Year | Project |
 |---|---|---|
 | **Grand Finalist — NASA Space Apps Challenge** | 2025 | ChronoClime — Weather Intelligence App |
-| **Grand Finalist — Smart India Hackathon (SIH25021)** | 2025 | KASA — AI Laser QR Marking System |
 | **Multiple Inter-College Hackathon Winner** | 2023–25 | Various AI & Full-Stack Projects |
 
 </div>
@@ -57,7 +56,6 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **AI / ML & Data**
 
@@ -65,7 +63,6 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Frontend**
 
@@ -82,10 +79,8 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 **Databases & Cloud**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
@@ -101,7 +96,7 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ### BananaSense AI — Intelligent Fruit Ripeness Detection
 
-> Production-grade computer vision platform for real-time banana ripeness classification using transfer learning.
+> Computer vision web app for banana ripeness classification (Unripe, Ripe, Overripe) using transfer learning.
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/banana-sense-ai)
 [![Live](https://img.shields.io/badge/Live-Demo-00C853?style=flat-square&logo=vercel)](https://banana-sense-ai.vercel.app/#dashboard)
@@ -109,10 +104,10 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs)
 
-- MobileNetV2 transfer learning with **~97% validation accuracy**
-- Real-time AI classification with shelf life estimation & spoilage risk scoring
-- Enterprise-grade analytics dashboard with CSV export
-- Full-stack deployment: AI training pipeline → FastAPI inference → Next.js frontend
+- MobileNetV2 transfer learning with about **97% validation accuracy** from the training run
+- Ripeness prediction with confidence, shelf life estimate and spoilage risk
+- Analytics dashboard, prediction history and CSV export
+- Deployed: FastAPI inference on Render, Next.js frontend on Vercel
 
 ---
 
@@ -125,26 +120,10 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/-ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
-- Designed **ACIS** (Adverse Condition Impact Score) — personalised 1–10 activity-centric weather risk metric
+- Designed **ACIS** (Activity Climate Index Score), a personalised 1–10 activity-centric weather score
 - Integrated ESP8266 IoT gateway for hardware-based GPS location input
 - Built AI weather chatbot + animated forecast UI + mobile-responsive frontend
 - Optimal Day Finder for proactive scheduling around weather windows
-
----
-
-### KASA — AI Laser QR Marking System
-
-> **Smart India Hackathon 2025 — Grand Finalist | SIH25021**
-
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-
-- QR lifecycle traceability system for Indian Railways track components
-- MobileNetV3 + Coral Edge TPU for on-device AI inference
-- AI analytics dashboard with failure-rate visualisations (Dash/Plotly)
-- Cloud backend syncing with Indian Railways UDM & TMS portals
 
 ---
 
@@ -152,14 +131,14 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 > Anomaly detection system for industrial machinery using edge processing and AI.
 
-[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/SIMM)
+[![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/Smart-Industrial-Machine-Monitoring)
 ![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
 - ESP32 FFT processing for real-time frequency analysis at the edge
 - Isolation Forest model for unsupervised anomaly detection
-- Digital Twin 3D dashboard built with React Three Fiber
-- Live telemetry streaming pipeline
+- React dashboard (Recharts) showing machine health and live telemetry. Team project: my part was the dashboard components, FastAPI routes and logger-to-backend flow
+- Dashboard polls the FastAPI backend every 3 seconds
 
 ---
 
@@ -169,18 +148,17 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/IDEACT)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-- 3-layer architecture: React → FastAPI → MongoDB with TF-IDF NLP classification pipeline
-- Multi-SDG classification with feasibility scoring & tech stack recommendations
+- FastAPI backend with a TF-IDF + Logistic Regression SDG classifier and a plain HTML/JS frontend
+- Multi-SDG classification, project ideas with tech stack suggestions (macro F1 0.94 on its own generated 510-problem dataset)
 - Outputs week-by-week project execution roadmaps — not just generic suggestions
 
 ---
 
 ### SwipeShop — Swipe-Based E-Commerce App
 
-> Tinder-style shopping experience — swipe to discover, tap to buy.
+> Tinder-style shopping app: swipe right to wishlist, swipe up to add to cart.
 
 [![Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/Ankitnotnani/SwipeShop)
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -195,28 +173,16 @@ I'm a third-year CS student at UPES Dehradun who builds things that ship. My wor
 
 ### ExamHub — Microservices Online Exam Platform
 
-> Scalable distributed exam system built on Spring Boot microservices.
+> Spring Boot microservices exam system. **Forked** from [aastha-19/Examhub](https://github.com/aastha-19/Examhub), not original work.
 
 ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 - 5 independent microservices: Auth, Exam, Result, API Gateway, Eureka Service Registry
-- JWT-based authentication with role-based access control
-- Spring Cloud + Eureka for service discovery and load balancing
-
----
-
-### ArthSahayak — Personal Finance Companion
-
-> Finance tracking and investment learning platform for students and young users.
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-- Expense tracking with live market data integration
-- Investment learning modules for financial literacy
-- Built for accessibility and simplicity for first-time investors
+- JWT-based authentication through the API gateway
+- Spring Cloud Eureka for service discovery
 
 ---
 
